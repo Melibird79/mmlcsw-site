@@ -1,3 +1,6 @@
+import sys
+if "--force" not in sys.argv:
+    sys.exit("City pages are now edited directly (Edit Website.bat). Running this would overwrite those edits. Use --force only on purpose.")
 import json, pathlib, html
 SRC = pathlib.Path(r"C:\Users\mmcke\Where Claude Works\Private-Practice\Launch\website\src")
 
