@@ -214,3 +214,28 @@ textarea { min-height: 140px; resize: vertical; }
 .creds li::before { content: "— "; color: var(--line-dark); }
 @media (max-width: 860px) { .hero-meta { grid-template-columns: 1fr; gap: 14px; } }
 @media (min-width: 861px) { .grid-3 > :nth-child(3n+1) { padding-left: 0; border-left: 0; } .grid-3 > :nth-child(n+4) { border-top: 1px solid var(--line); } }
+
+/* Therapy-or-coaching quiz band at the top of the home page */
+.quizband { background: var(--brass-light); color: var(--ink); padding: 16px 0; }
+.qb-intro { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+.qb-text { margin: 0; font-size: 1rem; }
+.qb-text strong { font: 400 1.25rem var(--serif); margin-right: 6px; }
+.quizband .btn { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.quizband .btn:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+.quizband .btn.ghost { background: transparent; color: var(--ink); border-color: var(--ink); }
+.quizband.open .qb-intro .qz-start { display: none; }
+.qz { max-width: 760px; padding: 22px 0 10px; }
+.qz-count { font: 600 .72rem var(--sans); letter-spacing: .16em; text-transform: uppercase; margin: 0 0 6px; }
+.qz h3 { font: 400 1.6rem/1.2 var(--serif); margin: 0 0 14px; }
+.qz-opts { display: grid; gap: 10px; }
+.qz-opts button { text-align: left; font: 500 1rem/1.4 var(--sans); color: var(--ink); background: var(--paper); border: 1px solid rgba(22,35,31,.25); padding: 13px 16px; cursor: pointer; transition: background .15s, border-color .15s; }
+.qz-opts button:hover, .qz-opts button:focus-visible { background: #fff; border-color: var(--ink); }
+.qz-result p { max-width: 640px; }
+.qz-result .btn-row { margin-top: 18px; }
+.qz-foot { display: flex; gap: 18px; flex-wrap: wrap; align-items: baseline; margin-top: 18px; }
+.qz-foot button { background: none; border: 0; padding: 0; font: 600 .74rem var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ink); border-bottom: 1px solid var(--ink); cursor: pointer; }
+.qz-note { flex-basis: 100%; font-size: .85rem; margin: 6px 0 0; }
+.pull { font: italic 400 1.3rem/1.45 var(--serif); color: var(--brass); margin-top: 28px; padding-left: 18px; border-left: 2px solid var(--brass-light); }
+/* In the website editor every quiz step shows at once, so all of it can be edited */
+.editing .qz, .editing .qz [hidden] { display: block !important; }
+.editing .qz-step, .editing .qz-result { border-top: 1px dashed var(--ink); padding-top: 12px; margin-top: 12px; }

@@ -50,7 +50,7 @@ SETTING_LABELS = {
     "TRAIN_90": "Training, 90 minutes ($)", "TRAIN_FULL": "Training, full day ($)",
     "FOUNDATIONS_SEAT": "Clinical Foundations, per seat ($)", "FOUNDATIONS_TEAM": "Clinical Foundations, per team ($)",
     "SESSION_LENGTH": "Session length wording", "EMAIL": "Email shown on the site", "PHONE": "Phone shown on the site",
-    "BOOKING_URL": "Booking link", "PSYCHOLOGY_TODAY_URL": "Psychology Today link", "LINKEDIN_URL": "LinkedIn link",
+    "BOOKING_URL": "Booking link", "PSYCHOLOGY_TODAY_URL": "Psychology Today link", "LINKEDIN_URL": "LinkedIn link", "HEARTFULL_URL": "Heartfull Wisdom coaching site link",
 }
 
 
@@ -140,6 +140,7 @@ def render_edit_page(name):
     body = re.sub(r"\{\{(\w+)\}\}", lambda m: str(merged.get(m.group(1), m.group(0))), body)
 
     body = re.sub(r"<head>", lambda m: '<head><base href="/site/">', body, count=1, flags=re.I)
+    body = re.sub(r"<body([^>]*)>", lambda m: "<body" + m.group(1) + " class=\"editing\">" if "class=" not in m.group(1) else m.group(0).replace('class="', 'class="editing '), body, count=1, flags=re.I)
     toolbar = TOOLBAR.replace("__PAGE__", name).replace("__FILES__", json.dumps(files))
     toolbar = toolbar.replace("__TITLE__", html.escape(meta.get("title", ""))).replace(
         "__DESC__", html.escape(meta.get("desc", "")))
@@ -416,7 +417,7 @@ TOOLBAR = r"""
     s.addEventListener("input", refresh);
     s.addEventListener("keydown", e => {
       if (e.key === "Enter") { e.preventDefault(); }
-      if (e.key === " " && s.closest("summary")) { e.preventDefault(); document.execCommand("insertText", false, " "); }
+      if (e.key === " " && (s.closest("summary") || s.closest("button"))) { e.preventDefault(); document.execCommand("insertText", false, " "); }
     });
     s.addEventListener("paste", e => {
       e.preventDefault();
@@ -427,6 +428,8 @@ TOOLBAR = r"""
   document.addEventListener("click", e => {
     const a = e.target.closest("a");
     if (a && !a.closest("#edbar")) e.preventDefault();
+    const bt = e.target.closest("button");
+    if (bt && !bt.closest("#edbar")) e.preventDefault();
     const sm = e.target.closest("summary");
     if (sm && e.target.closest(".ed")) e.preventDefault();
   }, true);
