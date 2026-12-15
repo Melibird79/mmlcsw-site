@@ -80,7 +80,7 @@ for f in sorted(SRC.glob("*.html")):
     raw = f.read_text(encoding="utf-8")
     vars_, body = page_vars(raw)
     nav = vars_["NAV"]
-    for name in ("work", "intensives", "mentorship", "about", "faq", "contact"):
+    for name in ("work", "fees", "trainings", "intensives", "mentorship", "consulting", "executives", "about", "faq", "contact", "burnout", "trauma"):
         vars_[f"ON_{name.upper()}"] = ' aria-current="page"' if nav == name else ""
     vars_["CANONICAL"] = cfg["DOMAIN"] + "/" + ("" if f.name == "index.html" else f.name)
     out = render(body, vars_)

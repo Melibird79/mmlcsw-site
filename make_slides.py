@@ -114,7 +114,7 @@ CASH_MONEY = ("Fees and payment", """
 <p>You pay for sessions directly. There's no insurance in the middle, so I'm clear about the cost up front.</p>
 <ul>
 <li>Individual session, 50 minutes: <strong>${{RATE}}</strong></li>
-<li>Individual session, 60 minutes: <strong>$200</strong></li>
+<li>Individual session, 60 minutes: <strong>${{RATE_60}}</strong></li>
 <li>Couples or relationship session, 50 minutes: <strong>${{COUPLES_RATE}}</strong></li>
 </ul>
 <p>I keep a card on file. It's charged after each session, and you get a receipt. Before we start, I'll send you a written <strong>Good Faith Estimate</strong>. It's the federally required estimate of your costs, so there are no surprises.</p>
@@ -130,7 +130,7 @@ CASH_CANCEL = ("Cancelling or rescheduling", """
 INS_MONEY = ("How insurance works with me", """
 <p>I'm not in network with any insurance plan. That means you pay me directly, and you can ask your plan to reimburse you. This is called "out of network."</p>
 <ul>
-<li>You pay my fee: <strong>${{RATE}}</strong> for 50 minutes, <strong>$200</strong> for 60 minutes. Couples sessions are <strong>${{COUPLES_RATE}}</strong>.</li>
+<li>You pay my fee: <strong>${{RATE}}</strong> for 50 minutes, <strong>${{RATE_60}}</strong> for 60 minutes. Couples sessions are <strong>${{COUPLES_RATE}}</strong>.</li>
 <li>I keep a card on file and charge it after each session.</li>
 <li>I give you a statement ("superbill") with the codes your plan needs. You submit it to your insurer.</li>
 <li>Before we start, I'll send you a written <strong>Good Faith Estimate</strong> of your costs.</li>
