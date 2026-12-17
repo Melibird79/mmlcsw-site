@@ -15,15 +15,15 @@ PAGES = [
         title="For ADHD and Autism Assessors | Therapy After a Late Diagnosis in California",
         desc="A trauma and burnout therapist for adults after an ADHD or autism evaluation: by secure video across California, working from your findings.",
         h1="You give them the answer. <em>Then they ask what comes next.</em>",
-        lede="Adults who leave an evaluation with a late diagnosis often feel relief and grief in the same week. Your waitlist is for testing, and the therapists you know are full, out of network, or unfamiliar with what the report means for daily life.",
+        lede="Adults who leave an evaluation with a late diagnosis often meet relief and grief in the same week. Your waitlist exists for testing, and the therapists you know are full, out of network, or unfamiliar with what the report means for a life already half lived.",
         seeing=[
-            "Years of masking that worked until it didn't, and the exhaustion that follows.",
-            "Shame from a lifetime of being told to try harder, now meeting an explanation that came late.",
-            "Older hurt underneath: school, family, relationships and workplaces that punished the way their mind works.",
+            "Years of masking that worked until it did not, and the exhaustion that follows.",
+            "The residue of a lifetime of being told to try harder, now meeting an explanation that arrived late.",
+            "Older injury beneath it: schools, families, relationships and workplaces that penalized the way their mind works.",
         ],
         work=[
-            "I work from your findings, not around them. We start with steadiness in the body and nervous system, then take up the history the diagnosis explains but cannot settle, using EMDR, the Flash Technique and parts work at a pace the client sets.",
-            "I don't diagnose or test, so your role stays clear, and with consent I'll let you know whether I've taken your client on.",
+            "I work from your findings, not around them. We begin with steadiness in the body and nervous system, then take up the history the diagnosis illuminates but cannot settle, through EMDR, the Flash Technique and parts work, at a pace the client sets.",
+            "I do not diagnose or test, so your role remains distinct, and with consent I will confirm whether I have taken your client on.",
         ],
     ),
     dict(
@@ -33,15 +33,15 @@ PAGES = [
         title="For Executive and Leadership Coaches | Trauma and Burnout Therapy in California",
         desc="When a capable client keeps stalling in the same place, a trauma and burnout therapist who has held leadership roles. Secure video across California.",
         h1="The plan is right. <em>Your client keeps not doing it.</em>",
-        lede="Good coaching moves people who are ready to move. Some clients arrive capable and motivated, agree with every step, and stall in the same place every time. You can sense something older running the show, and it sits outside what coaching should hold.",
+        lede="Good coaching moves people who are ready to move. Some clients arrive capable and motivated, endorse every step, and stall in the same place each time. You sense something older steering, and it lies beyond what coaching should hold.",
         seeing=[
             "A leader who freezes before the same kind of conversation, or overworks past every boundary they set.",
-            "Perfectionism and over-responsibility that pass for high performance until the body pushes back.",
-            "Burnout that rest doesn't touch, with old history surfacing as the load gets heavier.",
+            "Perfectionism and over-responsibility that pass for high performance until the body objects.",
+            "Burnout that rest cannot reach, with old history surfacing as the load grows heavier.",
         ],
         work=[
-            "I work with what sits underneath the strategy: the nervous system, implicit memory, and the parts of a person that learned to override themselves to get through. I have held leadership roles myself, as a clinical director and CEO, so I understand the pressure your clients carry.",
-            "Your client can keep working with you while we work together, and with consent I'm glad to coordinate.",
+            "I work with what lies beneath the strategy: the nervous system, implicit memory, and the parts of a person that learned to override themselves to get through. I have held leadership roles myself, as a clinical director and CEO, and understand the pressure your clients carry.",
+            "Your client can continue working with you alongside our work, and with consent I welcome coordination.",
         ],
     ),
     dict(
@@ -51,15 +51,15 @@ PAGES = [
         title="For Physicians | Referring Patients for Trauma and Burnout Therapy in California",
         desc="For physicians and prescribers whose patients carry stress, burnout or trauma the workup doesn't explain. Trauma-focused therapy by secure video across California.",
         h1="Symptoms the labs don't explain, <em>and a visit too short to hold them.</em>",
-        lede="You see patients whose sleep, digestion, pain or fatigue keep returning while their workups come back clean. You suspect stress or trauma underneath, and you need a therapist who will take it seriously and stay with them.",
+        lede="You see patients whose sleep, digestion, pain or fatigue keep returning while their workups come back clean. You suspect stress or trauma beneath it, and you need a therapist who will take it seriously and stay the course with them.",
         seeing=[
-            "Insomnia, tension and fatigue that follow a long stretch of overwork or a hard life event.",
-            "Patients in demanding roles, including other clinicians, who won't seek help unless someone they trust points the way.",
+            "Insomnia, tension and fatigue that follow a long season of overwork or a hard life event.",
+            "Patients in demanding roles, other clinicians among them, who will not seek help unless someone they trust points the way.",
             "A trauma history that keeps the body braced long after the danger has passed.",
         ],
         work=[
-            "Trauma and burnout therapy that starts with the body: regulation and steadiness first, then the history underneath, using EMDR, the Flash Technique and parts work.",
-            "I don't prescribe, so medication stays with you, and with your patient's consent I'll keep you informed.",
+            "Trauma and burnout therapy that begins with the body: regulation and steadiness first, then the history beneath, through EMDR, the Flash Technique and parts work.",
+            "I do not prescribe, so medication remains with you, and with your patient's consent I will keep you informed.",
         ],
     ),
     dict(
@@ -69,15 +69,15 @@ PAGES = [
         title="For Therapists with Full Caseloads | Trauma and Burnout Referrals in California",
         desc="A place to send trauma, burnout and professional referrals you can't take: a CCTP-II, EMDR-trained LCSW with a limited caseload, by video across California.",
         h1="The same calls every week, <em>and no one you trust to send them to.</em>",
-        lede="Your caseload is full and the inquiries keep coming: trauma, burnout, a professional who needs discretion, sometimes a colleague who can't see anyone in their own circle. Turning people away is part of the job. Knowing where to send them makes it easier.",
+        lede="Your caseload is full and the inquiries keep arriving: trauma, burnout, a professional who requires discretion, sometimes a colleague who cannot see anyone in their own circle. Turning people away is part of the work. Knowing where to send them lightens it.",
         seeing=[
             "Complex trauma that needs a specialist and more continuity than a waitlist allows.",
-            "Burned-out professionals, therapists and leaders among them, who need privacy.",
+            "Depleted professionals, therapists and leaders among them, who need privacy.",
             "Clients who would benefit from an intensive alongside or after weekly work.",
         ],
         work=[
-            "I keep a limited caseload so there is room for these referrals. I hold the CCTP-II credential in complex trauma and dissociation, and I'm trained in EMDR and the Flash Technique.",
-            "I've supervised and trained many clinicians, so I'm easy to consult with, and I'll tell you quickly if I'm not the right fit.",
+            "I keep a limited caseload so there is room for these referrals. I hold the CCTP-II credential in complex trauma and dissociation and am trained in EMDR and the Flash Technique.",
+            "Having supervised and trained many clinicians, I am easy to consult with, and I will tell you promptly if I am not the right fit.",
         ],
     ),
     dict(
@@ -87,15 +87,15 @@ PAGES = [
         title="Wildfire Recovery Referrals | Trauma Therapy After a Fire, by Video in California",
         desc="For professionals serving people from fire-affected communities: long-term trauma therapy by video across California from a therapist who worked Camp Fire recovery in her own community.",
         h1="Long after the fire, <em>people are still carrying it.</em>",
-        lede="Recovery after a wildfire takes years, and most of it happens after the news and the volunteers have moved on. The people you see are rebuilding, relocating or waiting, and the exhaustion and grief often arrive later than anyone expected.",
+        lede="Recovery after a wildfire takes years, and most of it unfolds after the cameras and the volunteers have gone. The people you see are rebuilding, relocating or waiting, and the exhaustion and grief often arrive later than anyone expected.",
         seeing=[
-            "Sleep and concentration that never came back, and a startle at smoke or sirens.",
+            "Sleep and concentration that never returned, and a startle at smoke or sirens.",
             "Grief for a home, a neighborhood and a way of life, with little room to feel it between claims and logistics.",
-            "Strain in families and couples as the months stretch on.",
+            "Strain in families and marriages as the months stretch on.",
         ],
         work=[
-            "I did trauma therapy and disaster case management after the Camp Fire, in my own community in Butte County. I know how long recovery takes and how much it matters to sit with someone who understands what was lost.",
-            "I offer steady, long-term trauma therapy by video anywhere in California, at the pace each person can manage.",
+            "After the Camp Fire I provided trauma therapy and disaster case management in my own community in Butte County. I know how long recovery takes, and how much it matters to sit with someone who understands what was lost.",
+            "I offer steady, long-term trauma therapy by video anywhere in California, at the pace each person can bear.",
         ],
     ),
 ]
@@ -122,14 +122,14 @@ def page(p):
   <div class="wrap grid-2">
     <div>
       <p class="label">No. 01 <b>What you may be seeing</b></p>
-      <h2>The people who keep landing in front of you.</h2>
+      <h2>The people who keep arriving at your door.</h2>
       <ul class="list-clean">
 {seeing}
       </ul>
     </div>
     <div>
       <p class="label">No. 02 <b>What I do with them</b></p>
-      <h2>A confident place to send them.</h2>
+      <h2>A place you can send them with confidence.</h2>
 {work}
     </div>
   </div>
@@ -155,7 +155,7 @@ def hub():
   <div class="wrap">
     <p class="label">For colleagues · California</p>
     <h1>When the same pain keeps walking through your door, <em>and you need somewhere good to send it.</em></h1>
-    <p class="lede">Most of the professionals who send me clients have a version of the same problem. A steady stream of people arrive with something you recognize, it isn't yours to treat, and the names on your list are full, out of network, or not quite right for this person. You want a place you can send them with confidence.</p>
+    <p class="lede">Most of the professionals who refer to me share a version of the same dilemma. A steady stream of people arrive carrying something you recognize, it is not yours to treat, and the names on your list are full, out of network, or not quite right for this person. You want somewhere you can send them with confidence.</p>
     <div class="btn-row">
       <a class="btn" href="mailto:{{{{EMAIL}}}}?subject=Referral%20question">Email me about a referral</a>
       <a class="btn ghost" href="#how">How a referral works</a>
@@ -171,7 +171,7 @@ def hub():
 <section>
   <div class="wrap">
     <p class="label">No. 01 <b>Find your situation</b></p>
-    <h2>Written for the people who send me clients.</h2>
+    <h2>Written for the professionals who refer to me.</h2>
     <div class="grid-3" style="margin-top:36px">
 {cards}
     </div>
