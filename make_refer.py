@@ -161,7 +161,7 @@ def hub():
       <a class="btn ghost" href="#how">How a referral works</a>
     </div>
     <div class="hero-meta">
-      <div><strong>Specialty</strong>Complex trauma and burnout · CCTP-II · EMDR · Flash Technique</div>
+      <div><strong>Specialty</strong>Trauma and burnout · CCTP-II · EMDR · Flash Technique</div>
       <div><strong>Where</strong>Secure video, for adults located anywhere in California</div>
       <div><strong>Response</strong>A reply within one business day, Monday through Thursday</div>
     </div>
