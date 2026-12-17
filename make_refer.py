@@ -13,7 +13,7 @@ PAGES = [
         who="For ADHD and autism assessors",
         short="You give them the answer, and they ask what comes next.",
         title="For ADHD and Autism Assessors | Therapy After a Late Diagnosis in California",
-        desc="A trauma and burnout therapist for adults after an ADHD or autism evaluation: by secure video across California, working from your findings.",
+        desc="A burnout and trauma therapist for adults after an ADHD or autism evaluation: by secure video across California, working from your findings.",
         h1="You give them the answer. <em>Then they ask what comes next.</em>",
         lede="Adults who leave an evaluation with a late diagnosis often meet relief and grief in the same week. Your waitlist exists for testing, and the therapists you know are full, out of network, or unfamiliar with what the report means for a life already half lived.",
         seeing=[
@@ -30,8 +30,8 @@ PAGES = [
         slug="refer-coaches",
         who="For coaches of leaders and professionals",
         short="The plan is right, and your client keeps not doing it.",
-        title="For Executive and Leadership Coaches | Trauma and Burnout Therapy in California",
-        desc="When a capable client keeps stalling in the same place, a trauma and burnout therapist who has held leadership roles. Secure video across California.",
+        title="For Executive and Leadership Coaches | Burnout and Trauma Therapy in California",
+        desc="When a capable client keeps stalling in the same place, a burnout and trauma therapist who has held leadership roles. Secure video across California.",
         h1="The plan is right. <em>Your client keeps not doing it.</em>",
         lede="Good coaching moves people who are ready to move. Some clients arrive capable and motivated, endorse every step, and stall in the same place each time. You sense something older steering, and it lies beyond what coaching should hold.",
         seeing=[
@@ -48,7 +48,7 @@ PAGES = [
         slug="refer-physicians",
         who="For physicians and prescribers",
         short="Symptoms the labs don't explain, and a visit too short to hold them.",
-        title="For Physicians | Referring Patients for Trauma and Burnout Therapy in California",
+        title="For Physicians | Referring Patients for Burnout and Trauma Therapy in California",
         desc="For physicians and prescribers whose patients carry stress, burnout or trauma the workup doesn't explain. Trauma-focused therapy by secure video across California.",
         h1="Symptoms the labs don't explain, <em>and a visit too short to hold them.</em>",
         lede="You see patients whose sleep, digestion, pain or fatigue keep returning while their workups come back clean. You suspect stress or trauma beneath it, and you need a therapist who will take it seriously and stay the course with them.",
@@ -58,7 +58,7 @@ PAGES = [
             "A trauma history that keeps the body braced long after the danger has passed.",
         ],
         work=[
-            "Trauma and burnout therapy that begins with the body: regulation and steadiness first, then the history beneath, through EMDR, the Flash Technique and parts work.",
+            "Burnout and trauma therapy that begins with the body: regulation and steadiness first, then the history beneath, through EMDR, the Flash Technique and parts work.",
             "I do not prescribe, so medication remains with you, and with your patient's consent I will keep you informed.",
         ],
     ),
@@ -66,10 +66,10 @@ PAGES = [
         slug="refer-therapists",
         who="For therapists with full caseloads",
         short="The same calls every week, and no one you trust to send them to.",
-        title="For Therapists with Full Caseloads | Trauma and Burnout Referrals in California",
-        desc="A place to send trauma, burnout and professional referrals you can't take: a CCTP-II, EMDR-trained LCSW with a limited caseload, by video across California.",
+        title="For Therapists with Full Caseloads | Burnout and Trauma Referrals in California",
+        desc="A place to send burnout, trauma and professional referrals you can't take: a CCTP-II, EMDR-trained LCSW with a limited caseload, by video across California.",
         h1="The same calls every week, <em>and no one you trust to send them to.</em>",
-        lede="Your caseload is full and the inquiries keep arriving: trauma, burnout, a professional who requires discretion, sometimes a colleague who cannot see anyone in their own circle. Turning people away is part of the work. Knowing where to send them lightens it.",
+        lede="Your caseload is full and the inquiries keep arriving: burnout, trauma, a professional who requires discretion, sometimes a colleague who cannot see anyone in their own circle. Turning people away is part of the work. Knowing where to send them lightens it.",
         seeing=[
             "Trauma surfacing in otherwise steady, high-functioning adults who need a specialist and more continuity than a waitlist allows.",
             "Depleted professionals, therapists and leaders among them, who need privacy.",
@@ -149,7 +149,7 @@ def hub():
       </div>"""
         for p in PAGES
     )
-    return f"""<!--title: For Referring Professionals | Trauma and Burnout Therapy by Video in California | Melissa McKenna, LCSW|desc: For assessors, coaches, physicians, therapists with full caseloads and professionals serving wildfire survivors: a trauma and burnout therapist by secure video across California.|nav: refer-->
+    return f"""<!--title: For Referring Professionals | Burnout and Trauma Therapy by Video in California | Melissa McKenna, LCSW|desc: For assessors, coaches, physicians, therapists with full caseloads and professionals serving wildfire survivors: a burnout and trauma therapist by secure video across California.|nav: refer-->
 {{{{> header}}}}
 <section class="hero dark">
   <div class="wrap">
@@ -161,7 +161,7 @@ def hub():
       <a class="btn ghost" href="#how">How a referral works</a>
     </div>
     <div class="hero-meta">
-      <div><strong>Specialty</strong>Trauma and burnout · CCTP-II · EMDR · Flash Technique</div>
+      <div><strong>Specialty</strong>Burnout and trauma · CCTP-II · EMDR · Flash Technique</div>
       <div><strong>Where</strong>Secure video, for adults located anywhere in California</div>
       <div><strong>Response</strong>A reply within one business day, Monday through Thursday</div>
     </div>
