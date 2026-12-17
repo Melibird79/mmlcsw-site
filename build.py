@@ -63,7 +63,7 @@ def page_vars(text: str):
     m = re.match(r"\s*<!--(.*?)-->", text, re.S)
     vars_ = {"TITLE": "", "DESC": "", "PATH": "", "NAV": ""}
     if m:
-        for part in m.group(1).split("|"):
+        for part in re.split(r"\|\s*(?=(?:title|desc|path|nav)\s*:)", m.group(1)):
             if ":" in part:
                 k, v = part.split(":", 1)
                 vars_[k.strip().upper()] = v.strip()
