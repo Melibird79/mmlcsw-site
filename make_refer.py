@@ -71,7 +71,7 @@ PAGES = [
         h1="The same calls every week, <em>and no one you trust to send them to.</em>",
         lede="Your caseload is full and the inquiries keep arriving: trauma, burnout, a professional who requires discretion, sometimes a colleague who cannot see anyone in their own circle. Turning people away is part of the work. Knowing where to send them lightens it.",
         seeing=[
-            "Complex trauma that needs a specialist and more continuity than a waitlist allows.",
+            "Trauma surfacing in otherwise steady, high-functioning adults who need a specialist and more continuity than a waitlist allows.",
             "Depleted professionals, therapists and leaders among them, who need privacy.",
             "Clients who would benefit from an intensive alongside or after weekly work.",
         ],
