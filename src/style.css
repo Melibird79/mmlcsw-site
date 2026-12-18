@@ -239,3 +239,6 @@ textarea { min-height: 140px; resize: vertical; }
 /* In the website editor every quiz step shows at once, so all of it can be edited */
 .editing .qz, .editing .qz [hidden] { display: block !important; }
 .editing .qz-step, .editing .qz-result { border-top: 1px dashed var(--ink); padding-top: 12px; margin-top: 12px; }
+
+.brief { margin-top: 20px; padding-left: 14px; border-left: 2px solid var(--brass-light); color: var(--muted); font-size: .95rem; max-width: 62ch; }
+.brief strong { color: var(--ink); font-weight: 600; }

@@ -1,0 +1,36 @@
+# Melissa McKenna, LCSW
+
+> Private burnout and trauma therapy by secure video for capable adults anywhere in California, plus half-day to two-day private intensives. Melissa McKenna is a California Licensed Clinical Social Worker (LCSW #112257), a Certified Clinical Trauma Professional, Level II (CCTP-II), trained in EMDR and the Flash Technique. She owns her practice and was formerly a clinical director and then CEO of a group practice. Her work is integrative, intuitive and parts-centered.
+
+## Who the practice serves
+- Capable, high-functioning adults whose lives work on the outside while burnout, recent trauma or older history asks for attention: executives and founders, physicians and clinicians, attorneys, caregivers, and people at a threshold or transition.
+- Clients must be physically in California during sessions.
+- Best suited to people steady enough day to day for outpatient work by video.
+- Not a fit for: frequent dissociation or lost time, recent psychiatric hospitalization, active self-harm or suicidality, medication management, or court-ordered treatment. In a crisis, call or text 988, or 911.
+
+## Approach
+- Steadiness first, at a pace the body can trust; clients do not have to retell everything.
+- Integrative and parts-centered (IFS-informed parts work), drawing on EMDR, the Flash Technique, somatic practice and contemplative tradition, attending to where these methods converge.
+
+## Fees and logistics
+- Individual session: ${{RATE}} (50 minutes); couples: ${{COUPLES_RATE}}.
+- Intensives: half day ${{HALF_DAY}}, full day ${{FULL_DAY}}, two days ${{TWO_DAY}}; each includes preparation, a written summary and two follow-up sessions.
+- Private pay; superbill available for out-of-network reimbursement.
+- Contact: {{EMAIL}} · {{PHONE}}
+
+## Key pages
+- [Burnout therapy]({{DOMAIN}}/burnout.html)
+- [Trauma therapy]({{DOMAIN}}/trauma.html)
+- [Private intensives]({{DOMAIN}}/intensives.html)
+- [Therapy for executives and leaders]({{DOMAIN}}/executives.html)
+- [How I work]({{DOMAIN}}/work-with-me.html)
+- [Fees]({{DOMAIN}}/fees.html)
+- [Questions]({{DOMAIN}}/faq.html)
+- [About Melissa]({{DOMAIN}}/about.html)
+- [For referring professionals]({{DOMAIN}}/refer.html)
+- [Fractional clinical director and consulting for group practices]({{DOMAIN}}/consulting.html)
+- [Trainings for clinicians]({{DOMAIN}}/trainings.html)
+- [Mentorship for clinicians]({{DOMAIN}}/mentorship.html)
+
+## Regions served by video
+San Francisco Bay Area, Los Angeles, Orange County, San Diego, Santa Barbara, Marin County, and Chico and the North State.

@@ -96,14 +96,28 @@ for sub in ("img", "learn", "downloads"):  # learn = the client mini-courses (co
         shutil.copytree(SRC / sub, DIST / sub)
 
 # sitemap + robots
+import datetime as _dt
+_today = _dt.date.today().isoformat()
 urls = "".join(
-    f"<url><loc>{cfg['DOMAIN']}/{'' if p == 'index.html' else p}</loc></url>" for p in pages
+    f"<url><loc>{cfg['DOMAIN']}/{'' if p == 'index.html' else p}</loc><lastmod>{_today}</lastmod></url>" for p in pages
 )
 (DIST / "sitemap.xml").write_text(
     f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',
     encoding="utf-8",
 )
-(DIST / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {cfg['DOMAIN']}/sitemap.xml\n", encoding="utf-8")
+_bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User",
+         "PerplexityBot", "Perplexity-User", "Google-Extended", "Applebot-Extended", "Bingbot"]
+(DIST / "robots.txt").write_text(
+    "User-agent: *\nAllow: /\n\n" + "".join(f"User-agent: {b}\nAllow: /\n\n" for b in _bots)
+    + f"Sitemap: {cfg['DOMAIN']}/sitemap.xml\n", encoding="utf-8")
+# llms.txt: plain summary for AI engines (tokens filled from config)
+if (SRC / "llms.txt").exists():
+    _l = (SRC / "llms.txt").read_text(encoding="utf-8")
+    for k, v in cfg.items():
+        _l = _l.replace("{{" + k + "}}", str(v))
+    (DIST / "llms.txt").write_text(_l, encoding="utf-8")
+for _f in SRC.glob("*.key.txt"):
+    shutil.copy(_f, DIST / _f.name.replace(".key.txt", ".txt"))
 
 print(f"Built {len(pages)} pages into {DIST}")
 for w in dict.fromkeys(warnings):
