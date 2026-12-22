@@ -244,3 +244,11 @@ textarea { min-height: 140px; resize: vertical; }
 .brief strong { color: var(--ink); font-weight: 600; }
 
 .hero-meta-wide { grid-column: 1 / -1; margin-top: 0; }
+
+/* phones: keep the longer header tagline from pushing Menu off screen */
+@media (max-width: 480px) {
+  .bar { gap: 12px; padding-left: 20px; padding-right: 20px; }
+  .brand { gap: 9px; }
+  .brand small { font-size: .5rem; letter-spacing: .07em; }
+  .menu-btn { padding: 8px 11px; letter-spacing: .1em; }
+}
